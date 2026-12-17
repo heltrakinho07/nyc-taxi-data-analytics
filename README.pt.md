@@ -27,6 +27,8 @@ Portfólio independente de aprendizagem, desenvolvido com assistência de IA e i
 - [Origem dos dados e configuração](data/README.md)
 - [Resultados agregados](results/summary.json)
 
+- [Gráficos e visualizações bilingues](visualizations/README.md)
+
 ## Reprodução
 
 ```bash
