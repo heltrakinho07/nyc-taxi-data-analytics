@@ -1,0 +1,10 @@
+# Data and generated outputs
+data/*
+!data/README.md
+outputs/
+*.csv
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+.DS_Store
