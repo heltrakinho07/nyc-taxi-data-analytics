@@ -1,0 +1,152 @@
+{
+  "rows": 22699,
+  "columns": 18,
+  "missing_cells": 0,
+  "duplicates": 0,
+  "unique_ids": 22699,
+  "flagged": 321,
+  "flagged_pct": 1.4141592140622934,
+  "recorded_total_usd": 370232.09,
+  "mean_fare": 13.026629,
+  "median_fare": 9.5,
+  "mean_distance_mi": 2.913313,
+  "median_duration_min": 11.183333,
+  "distance_fare_pearson": 0.756599,
+  "top20_overlap": 7,
+  "unparsed_pickup": 0,
+  "unparsed_dropoff": 0,
+  "engineered_features": 8,
+  "flags": {
+    "zero_distance": 148,
+    "negative_fare": 14,
+    "zero_fare": 6,
+    "negative_total": 14,
+    "zero_passenger": 33,
+    "nonpositive_duration": 27,
+    "duration_over_120min": 48,
+    "speed_over_80mph": 27,
+    "rate_outside_1_to_6": 1,
+    "fare_over_100usd": 13,
+    "total_component_difference": 43
+  },
+  "monthly_trips": [
+    1997,
+    1769,
+    2049,
+    2019,
+    2013,
+    1964,
+    1697,
+    1724,
+    1734,
+    2027,
+    1843,
+    1863
+  ],
+  "hourly_trips": [
+    737,
+    525,
+    386,
+    287,
+    235,
+    235,
+    499,
+    857,
+    1020,
+    1112,
+    1040,
+    1088,
+    1114,
+    1127,
+    1224,
+    1167,
+    1132,
+    1216,
+    1449,
+    1454,
+    1295,
+    1281,
+    1213,
+    1006
+  ],
+  "correlation": {
+    "distance_fare": 0.756599,
+    "distance_total": 0.767182,
+    "fare_total": 0.987303
+  },
+  "payment": [
+    {
+      "code": 1,
+      "trips": 15265,
+      "mean_fare": 13.429748,
+      "mean_tip": 2.7298
+    },
+    {
+      "code": 2,
+      "trips": 7267,
+      "mean_fare": 12.213546,
+      "mean_tip": 0
+    },
+    {
+      "code": 3,
+      "trips": 121,
+      "mean_fare": 12.186116,
+      "mean_tip": 0
+    },
+    {
+      "code": 4,
+      "trips": 46,
+      "mean_fare": 9.913043,
+      "mean_tip": 0
+    }
+  ],
+  "vendor": [
+    {
+      "code": 1,
+      "trips": 10073,
+      "mean_total": 16.298119
+    },
+    {
+      "code": 2,
+      "trips": 12626,
+      "mean_total": 16.320382
+    }
+  ],
+  "credit_card_tips_by_passenger": [
+    {
+      "passengers": 0,
+      "trips": 27,
+      "mean_tip": 2.61037
+    },
+    {
+      "passengers": 1,
+      "trips": 10977,
+      "mean_tip": 2.714681
+    },
+    {
+      "passengers": 2,
+      "trips": 2168,
+      "mean_tip": 2.829949
+    },
+    {
+      "passengers": 3,
+      "trips": 600,
+      "mean_tip": 2.7268
+    },
+    {
+      "passengers": 4,
+      "trips": 267,
+      "mean_tip": 2.607753
+    },
+    {
+      "passengers": 5,
+      "trips": 775,
+      "mean_tip": 2.762645
+    },
+    {
+      "passengers": 6,
+      "trips": 451,
+      "mean_tip": 2.643326
+    }
+  ]
+}
