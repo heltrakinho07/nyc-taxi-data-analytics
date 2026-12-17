@@ -29,6 +29,8 @@ The supplied CSV is a sample of the 2017 taxi records, not the full NYC trip pop
 - [Data source and setup](data/README.md)
 - [Aggregate results](results/summary.json)
 
+- [Bilingual charts and visualizations](visualizations/README.md)
+
 ## Reproduce locally
 
 ```bash
