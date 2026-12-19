@@ -1,0 +1,672 @@
+{
+  "source_sha256": "252200044ec1677a763eb3386333a3a1737daa608110639cb13b197fa1324b6d",
+  "source_rows": 22699,
+  "source_columns": 18,
+  "screening_flag_counts": {
+    "invalid_timestamp": 0,
+    "nonpositive_duration": 27,
+    "nonpositive_distance": 148,
+    "nonpositive_fare": 20,
+    "negative_total": 14,
+    "nonpositive_passengers": 33,
+    "speed_over_80_mph": 27,
+    "duplicate_row": 0,
+    "missing_core": 0
+  },
+  "screened_out": 224,
+  "scopes": {
+    "raw": {
+      "trips": 22699,
+      "recorded_total_usd": 370232.09,
+      "duration_mean": 17.013776671512694,
+      "duration_median": 11.183333333333334,
+      "distance_mean": 2.9133129212740654,
+      "fare_mean": 13.026629366932463,
+      "fare_median": 9.5,
+      "distance_fare_pearson": 0.7565989842423744
+    },
+    "screened": {
+      "trips": 22475,
+      "recorded_total_usd": 363771.62,
+      "duration_mean": 17.086773451983685,
+      "duration_median": 11.25,
+      "distance_mean": 2.933294327030034,
+      "fare_mean": 12.91799421579533,
+      "fare_median": 9.5,
+      "distance_fare_pearson": 0.9429636550343975
+    },
+    "screened_duration_le_120": {
+      "trips": 22428,
+      "recorded_total_usd": 362637.08,
+      "duration_mean": 14.42151923191249,
+      "duration_median": 11.233333333333333,
+      "distance_mean": 2.928595059746745,
+      "fare_mean": 12.903242375601929,
+      "fare_median": 9.5,
+      "distance_fare_pearson": 0.9430325734885591
+    },
+    "screened_duration_iqr": {
+      "trips": 21262,
+      "recorded_total_usd": 301335.75,
+      "duration_mean": 12.503251497193743,
+      "duration_median": 10.716666666666667,
+      "distance_mean": 2.4071568996331485,
+      "fare_mean": 11.277533157746213,
+      "fare_median": 9.0,
+      "distance_fare_pearson": 0.9300709249920672
+    }
+  },
+  "iqr_raw": [
+    {
+      "metric": "duration_minutes",
+      "q1": 6.65,
+      "q3": 18.383333333333333,
+      "iqr": 11.733333333333333,
+      "lower": -10.949999999999998,
+      "upper": 35.983333333333334,
+      "below": 1,
+      "above": 1227,
+      "flagged": 1228
+    },
+    {
+      "metric": "trip_distance",
+      "q1": 0.99,
+      "q3": 3.06,
+      "iqr": 2.0700000000000003,
+      "lower": -2.115,
+      "upper": 6.165000000000001,
+      "below": 0,
+      "above": 2527,
+      "flagged": 2527
+    },
+    {
+      "metric": "fare_amount",
+      "q1": 6.5,
+      "q3": 14.5,
+      "iqr": 8.0,
+      "lower": -5.5,
+      "upper": 26.5,
+      "below": 1,
+      "above": 2063,
+      "flagged": 2064
+    },
+    {
+      "metric": "total_amount",
+      "q1": 8.75,
+      "q3": 17.8,
+      "iqr": 9.05,
+      "lower": -4.825000000000001,
+      "upper": 31.375,
+      "below": 5,
+      "above": 2156,
+      "flagged": 2161
+    },
+    {
+      "metric": "tip_amount",
+      "q1": 0.0,
+      "q3": 2.45,
+      "iqr": 2.45,
+      "lower": -3.6750000000000003,
+      "upper": 6.125,
+      "below": 0,
+      "above": 1186,
+      "flagged": 1186
+    }
+  ],
+  "iqr_screened": [
+    {
+      "metric": "duration_minutes",
+      "q1": 6.741666666666667,
+      "q3": 18.466666666666665,
+      "iqr": 11.724999999999998,
+      "lower": -10.845833333333331,
+      "upper": 36.05416666666666,
+      "below": 0,
+      "above": 1213,
+      "flagged": 1213
+    },
+    {
+      "metric": "trip_distance",
+      "q1": 1.0,
+      "q3": 3.09,
+      "iqr": 2.09,
+      "lower": -2.135,
+      "upper": 6.225,
+      "below": 0,
+      "above": 2481,
+      "flagged": 2481
+    },
+    {
+      "metric": "fare_amount",
+      "q1": 6.5,
+      "q3": 14.5,
+      "iqr": 8.0,
+      "lower": -5.5,
+      "upper": 26.5,
+      "below": 0,
+      "above": 2011,
+      "flagged": 2011
+    },
+    {
+      "metric": "total_amount",
+      "q1": 8.75,
+      "q3": 17.8,
+      "iqr": 9.05,
+      "lower": -4.825000000000001,
+      "upper": 31.375,
+      "below": 0,
+      "above": 2106,
+      "flagged": 2106
+    },
+    {
+      "metric": "tip_amount",
+      "q1": 0.0,
+      "q3": 2.45,
+      "iqr": 2.45,
+      "lower": -3.6750000000000003,
+      "upper": 6.125,
+      "below": 0,
+      "above": 1155,
+      "flagged": 1155
+    }
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "trips": 1997,
+      "recorded_total_usd": 31735.25,
+      "mean_fare_usd": 12.6626,
+      "median_duration_min": 10.6333
+    },
+    {
+      "month": 2,
+      "trips": 1769,
+      "recorded_total_usd": 28937.89,
+      "mean_fare_usd": 13.0052,
+      "median_duration_min": 11.0167
+    },
+    {
+      "month": 3,
+      "trips": 2049,
+      "recorded_total_usd": 33085.89,
+      "mean_fare_usd": 12.9036,
+      "median_duration_min": 11.15
+    },
+    {
+      "month": 4,
+      "trips": 2019,
+      "recorded_total_usd": 32012.54,
+      "mean_fare_usd": 12.6479,
+      "median_duration_min": 10.8667
+    },
+    {
+      "month": 5,
+      "trips": 2013,
+      "recorded_total_usd": 33828.58,
+      "mean_fare_usd": 13.3979,
+      "median_duration_min": 11.6333
+    },
+    {
+      "month": 6,
+      "trips": 1964,
+      "recorded_total_usd": 32920.52,
+      "mean_fare_usd": 13.4688,
+      "median_duration_min": 11.65
+    },
+    {
+      "month": 7,
+      "trips": 1697,
+      "recorded_total_usd": 26617.64,
+      "mean_fare_usd": 12.5889,
+      "median_duration_min": 11.0667
+    },
+    {
+      "month": 8,
+      "trips": 1724,
+      "recorded_total_usd": 27759.56,
+      "mean_fare_usd": 12.9252,
+      "median_duration_min": 10.9833
+    },
+    {
+      "month": 9,
+      "trips": 1734,
+      "recorded_total_usd": 28206.38,
+      "mean_fare_usd": 13.0115,
+      "median_duration_min": 10.875
+    },
+    {
+      "month": 10,
+      "trips": 2027,
+      "recorded_total_usd": 33065.83,
+      "mean_fare_usd": 12.9679,
+      "median_duration_min": 11.35
+    },
+    {
+      "month": 11,
+      "trips": 1843,
+      "recorded_total_usd": 30800.44,
+      "mean_fare_usd": 13.3033,
+      "median_duration_min": 11.6833
+    },
+    {
+      "month": 12,
+      "trips": 1863,
+      "recorded_total_usd": 31261.57,
+      "mean_fare_usd": 13.4125,
+      "median_duration_min": 11.3
+    }
+  ],
+  "quarterly": [
+    {
+      "quarter": 1,
+      "trips": 5815,
+      "recorded_total_usd": 93759.03,
+      "mean_fare_usd": 12.8518,
+      "median_duration_min": 10.9
+    },
+    {
+      "quarter": 2,
+      "trips": 5996,
+      "recorded_total_usd": 98761.64,
+      "mean_fare_usd": 13.1686,
+      "median_duration_min": 11.35
+    },
+    {
+      "quarter": 3,
+      "trips": 5155,
+      "recorded_total_usd": 82583.58,
+      "mean_fare_usd": 12.8435,
+      "median_duration_min": 10.9833
+    },
+    {
+      "quarter": 4,
+      "trips": 5733,
+      "recorded_total_usd": 95127.84,
+      "mean_fare_usd": 13.2202,
+      "median_duration_min": 11.4333
+    }
+  ],
+  "weekday": [
+    {
+      "weekday": "Monday",
+      "trips": 2931,
+      "recorded_total_usd": 49574.37,
+      "mean_fare_usd": 13.4329,
+      "median_duration_min": 10.6833
+    },
+    {
+      "weekday": "Tuesday",
+      "trips": 3198,
+      "recorded_total_usd": 52527.14,
+      "mean_fare_usd": 13.0529,
+      "median_duration_min": 11.3167
+    },
+    {
+      "weekday": "Wednesday",
+      "trips": 3390,
+      "recorded_total_usd": 55310.47,
+      "mean_fare_usd": 12.8867,
+      "median_duration_min": 11.85
+    },
+    {
+      "weekday": "Thursday",
+      "trips": 3402,
+      "recorded_total_usd": 57181.91,
+      "mean_fare_usd": 13.3736,
+      "median_duration_min": 11.6833
+    },
+    {
+      "weekday": "Friday",
+      "trips": 3413,
+      "recorded_total_usd": 55818.74,
+      "mean_fare_usd": 12.98,
+      "median_duration_min": 11.6333
+    },
+    {
+      "weekday": "Saturday",
+      "trips": 3367,
+      "recorded_total_usd": 51195.4,
+      "mean_fare_usd": 12.3508,
+      "median_duration_min": 10.65
+    },
+    {
+      "weekday": "Sunday",
+      "trips": 2998,
+      "recorded_total_usd": 48624.06,
+      "mean_fare_usd": 13.1782,
+      "median_duration_min": 10.1833
+    }
+  ],
+  "hourly": [
+    {
+      "hour": 0,
+      "trips": 737,
+      "recorded_total_usd": 12078.01,
+      "mean_fare_usd": 13.0081,
+      "median_duration_min": 10.2667
+    },
+    {
+      "hour": 1,
+      "trips": 525,
+      "recorded_total_usd": 7772.33,
+      "mean_fare_usd": 11.8019,
+      "median_duration_min": 9.35
+    },
+    {
+      "hour": 2,
+      "trips": 386,
+      "recorded_total_usd": 5875.24,
+      "mean_fare_usd": 12.1684,
+      "median_duration_min": 9.7083
+    },
+    {
+      "hour": 3,
+      "trips": 287,
+      "recorded_total_usd": 4731.38,
+      "mean_fare_usd": 13.5348,
+      "median_duration_min": 9.9167
+    },
+    {
+      "hour": 4,
+      "trips": 235,
+      "recorded_total_usd": 4276.47,
+      "mean_fare_usd": 14.7894,
+      "median_duration_min": 9.2
+    },
+    {
+      "hour": 5,
+      "trips": 235,
+      "recorded_total_usd": 5682.34,
+      "mean_fare_usd": 19.4957,
+      "median_duration_min": 8.2833
+    },
+    {
+      "hour": 6,
+      "trips": 499,
+      "recorded_total_usd": 8115.45,
+      "mean_fare_usd": 13.0718,
+      "median_duration_min": 8.0167
+    },
+    {
+      "hour": 7,
+      "trips": 857,
+      "recorded_total_usd": 12387.86,
+      "mean_fare_usd": 11.535,
+      "median_duration_min": 9.5
+    },
+    {
+      "hour": 8,
+      "trips": 1020,
+      "recorded_total_usd": 15668.48,
+      "mean_fare_usd": 12.36,
+      "median_duration_min": 10.8583
+    },
+    {
+      "hour": 9,
+      "trips": 1112,
+      "recorded_total_usd": 17530.0,
+      "mean_fare_usd": 12.8719,
+      "median_duration_min": 12.0083
+    },
+    {
+      "hour": 10,
+      "trips": 1040,
+      "recorded_total_usd": 16206.1,
+      "mean_fare_usd": 12.726,
+      "median_duration_min": 11.1
+    },
+    {
+      "hour": 11,
+      "trips": 1088,
+      "recorded_total_usd": 17822.91,
+      "mean_fare_usd": 13.3208,
+      "median_duration_min": 11.8417
+    },
+    {
+      "hour": 12,
+      "trips": 1114,
+      "recorded_total_usd": 17573.18,
+      "mean_fare_usd": 12.9513,
+      "median_duration_min": 11.7667
+    },
+    {
+      "hour": 13,
+      "trips": 1127,
+      "recorded_total_usd": 18039.89,
+      "mean_fare_usd": 13.1411,
+      "median_duration_min": 11.85
+    },
+    {
+      "hour": 14,
+      "trips": 1224,
+      "recorded_total_usd": 20393.67,
+      "mean_fare_usd": 13.654,
+      "median_duration_min": 11.9167
+    },
+    {
+      "hour": 15,
+      "trips": 1167,
+      "recorded_total_usd": 19626.54,
+      "mean_fare_usd": 13.8018,
+      "median_duration_min": 12.4833
+    },
+    {
+      "hour": 16,
+      "trips": 1132,
+      "recorded_total_usd": 19674.33,
+      "mean_fare_usd": 13.6316,
+      "median_duration_min": 12.0333
+    },
+    {
+      "hour": 17,
+      "trips": 1216,
+      "recorded_total_usd": 21053.27,
+      "mean_fare_usd": 13.5433,
+      "median_duration_min": 12.175
+    },
+    {
+      "hour": 18,
+      "trips": 1449,
+      "recorded_total_usd": 24907.02,
+      "mean_fare_usd": 13.2764,
+      "median_duration_min": 12.15
+    },
+    {
+      "hour": 19,
+      "trips": 1454,
+      "recorded_total_usd": 22634.96,
+      "mean_fare_usd": 12.0272,
+      "median_duration_min": 11.45
+    },
+    {
+      "hour": 20,
+      "trips": 1295,
+      "recorded_total_usd": 20346.32,
+      "mean_fare_usd": 12.3102,
+      "median_duration_min": 10.4
+    },
+    {
+      "hour": 21,
+      "trips": 1281,
+      "recorded_total_usd": 20891.51,
+      "mean_fare_usd": 12.7674,
+      "median_duration_min": 11.15
+    },
+    {
+      "hour": 22,
+      "trips": 1213,
+      "recorded_total_usd": 19958.93,
+      "mean_fare_usd": 12.9225,
+      "median_duration_min": 11.0167
+    },
+    {
+      "hour": 23,
+      "trips": 1006,
+      "recorded_total_usd": 16985.9,
+      "mean_fare_usd": 13.4786,
+      "median_duration_min": 10.9083
+    }
+  ],
+  "correlation_raw": {
+    "duration_minutes": {
+      "duration_minutes": 1.0,
+      "trip_distance": 0.153608,
+      "fare_amount": 0.128406,
+      "total_amount": 0.126357,
+      "tip_amount": 0.072617
+    },
+    "trip_distance": {
+      "duration_minutes": 0.153608,
+      "trip_distance": 1.0,
+      "fare_amount": 0.756599,
+      "total_amount": 0.767182,
+      "tip_amount": 0.502242
+    },
+    "fare_amount": {
+      "duration_minutes": 0.128406,
+      "trip_distance": 0.756599,
+      "fare_amount": 1.0,
+      "total_amount": 0.987303,
+      "tip_amount": 0.678835
+    },
+    "total_amount": {
+      "duration_minutes": 0.126357,
+      "trip_distance": 0.767182,
+      "fare_amount": 0.987303,
+      "total_amount": 1.0,
+      "tip_amount": 0.770913
+    },
+    "tip_amount": {
+      "duration_minutes": 0.072617,
+      "trip_distance": 0.502242,
+      "fare_amount": 0.678835,
+      "total_amount": 0.770913,
+      "tip_amount": 1.0
+    }
+  },
+  "correlation_screened": {
+    "duration_minutes": {
+      "duration_minutes": 1.0,
+      "trip_distance": 0.154828,
+      "fare_amount": 0.175868,
+      "total_amount": 0.167679,
+      "tip_amount": 0.08772
+    },
+    "trip_distance": {
+      "duration_minutes": 0.154828,
+      "trip_distance": 1.0,
+      "fare_amount": 0.942964,
+      "total_amount": 0.936326,
+      "tip_amount": 0.587812
+    },
+    "fare_amount": {
+      "duration_minutes": 0.175868,
+      "trip_distance": 0.942964,
+      "fare_amount": 1.0,
+      "total_amount": 0.983427,
+      "tip_amount": 0.601671
+    },
+    "total_amount": {
+      "duration_minutes": 0.167679,
+      "trip_distance": 0.936326,
+      "fare_amount": 0.983427,
+      "total_amount": 1.0,
+      "tip_amount": 0.718788
+    },
+    "tip_amount": {
+      "duration_minutes": 0.08772,
+      "trip_distance": 0.587812,
+      "fare_amount": 0.601671,
+      "total_amount": 0.718788,
+      "tip_amount": 1.0
+    }
+  },
+  "top_pickups": [
+    {
+      "zone": 237,
+      "trips": 890
+    },
+    {
+      "zone": 161,
+      "trips": 861
+    },
+    {
+      "zone": 186,
+      "trips": 792
+    },
+    {
+      "zone": 236,
+      "trips": 785
+    },
+    {
+      "zone": 162,
+      "trips": 779
+    },
+    {
+      "zone": 234,
+      "trips": 749
+    },
+    {
+      "zone": 170,
+      "trips": 749
+    },
+    {
+      "zone": 48,
+      "trips": 741
+    },
+    {
+      "zone": 230,
+      "trips": 739
+    },
+    {
+      "zone": 142,
+      "trips": 649
+    }
+  ],
+  "top_dropoffs": [
+    {
+      "zone": 161,
+      "trips": 858
+    },
+    {
+      "zone": 236,
+      "trips": 802
+    },
+    {
+      "zone": 230,
+      "trips": 761
+    },
+    {
+      "zone": 237,
+      "trips": 759
+    },
+    {
+      "zone": 170,
+      "trips": 699
+    },
+    {
+      "zone": 162,
+      "trips": 681
+    },
+    {
+      "zone": 234,
+      "trips": 661
+    },
+    {
+      "zone": 186,
+      "trips": 653
+    },
+    {
+      "zone": 48,
+      "trips": 619
+    },
+    {
+      "zone": 142,
+      "trips": 612
+    }
+  ],
+  "scatter_public_bins": 47,
+  "scatter_public_trips": 22443,
+  "scatter_suppressed_bins": 15,
+  "scatter_suppressed_trips": 32
+}
