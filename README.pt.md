@@ -44,10 +44,26 @@ jupyter notebook notebooks/01_data_inspection.ipynb
 
 O código preserva os dados originais e gera tabelas, contagens de alertas, gráficos e JSON em `outputs/`. O CSV e os modelos oficiais do curso não são redistribuídos.
 
+## Fase 02 — Análise exploratória e visualização
+
+Análise executada sobre a amostra original: 22.475 viagens na vista em triagem, 224 sinalizadas (0,99%) e 1.228 durações sinalizadas pelo IQR nos dados originais. Os valores extremos não foram eliminados da fonte.
+
+- [Relatório EDA (PT)](reports/phase_02/analysis.pt.md) · [EN](reports/phase_02/analysis.en.md)
+- [Resumo executivo (PT)](reports/phase_02/executive_summary.pt.md) · [EN](reports/phase_02/executive_summary.en.md)
+- [Notebook bilingue executado](notebooks/02_exploratory_data_analysis.ipynb) · [Código](src/eda.py) · [Resultados JSON](results/phase_02/summary.json)
+- [Galeria de seis gráficos](visualizations/phase_02/README.md)
+- [Tableau: CSV agregado e guia](tableau/README.md) — workbook no Tableau Public ainda por publicar.
+
+```bash
+python src/eda.py data/2017_Yellow_Taxi_Trip_Data.csv
+jupyter notebook notebooks/02_exploratory_data_analysis.ipynb
+```
+
 ## Roteiro
 
 - [x] Inspecção, auditoria, estatística preliminar e engenharia de variáveis.
-- [ ] Análise exploratória aprofundada.
+- [x] Análise exploratória e visualizações Python; CSV preparado para Tableau.
+- [ ] Publicar workbook Tableau Public.
 - [ ] Inferência estatística e testes de hipóteses.
 - [ ] Regressão e previsão tarifária.
 - [ ] Machine learning e avaliação.
