@@ -46,10 +46,26 @@ jupyter notebook notebooks/01_data_inspection.ipynb
 
 The pipeline preserves raw records and generates aggregate CSV tables, quality flags counts, plots, and JSON in `outputs/`. The sample and official course templates are intentionally excluded from this public repository.
 
+## Phase 02 — Exploratory data analysis and visualization
+
+Executed on the original sample: 22,475 trips in the screened view, 224 flagged (0.99%), and 1,228 raw duration IQR flags. No extreme records were deleted from the source.
+
+- [EDA report (EN)](reports/phase_02/analysis.en.md) · [PT](reports/phase_02/analysis.pt.md)
+- [Executive summary (EN)](reports/phase_02/executive_summary.en.md) · [PT](reports/phase_02/executive_summary.pt.md)
+- [Executed bilingual notebook](notebooks/02_exploratory_data_analysis.ipynb) · [Python code](src/eda.py) · [Results JSON](results/phase_02/summary.json)
+- [Six-chart gallery](visualizations/phase_02/README.md)
+- [Tableau: aggregate CSV and guide](tableau/README.md) — Tableau Public workbook not yet published.
+
+```bash
+python src/eda.py data/2017_Yellow_Taxi_Trip_Data.csv
+jupyter notebook notebooks/02_exploratory_data_analysis.ipynb
+```
+
 ## Roadmap
 
 - [x] Phase 01: Data inspection, quality audit, feature engineering and preliminary descriptive analysis.
-- [ ] Phase 02: Exploratory data analysis and visualizations.
+- [x] Phase 02: Exploratory data analysis and Python visualizations; Tableau-ready CSV.
+- [ ] Publish the Tableau Public workbook.
 - [ ] Phase 03: Statistical inference and hypothesis testing.
 - [ ] Phase 04: Regression and baseline fare estimation.
 - [ ] Phase 05: Machine learning evaluation.
