@@ -2,6 +2,8 @@
 
 [English](README.md) | **Português**
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat) ![SciPy](https://img.shields.io/badge/SciPy-0054A6?style=flat&logo=scipy) ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=flat&logo=jupyter) ![Streamlit](https://img.shields.io/badge/Streamlit-ready-FF4B4B?style=flat&logo=streamlit) ![Plotly](https://img.shields.io/badge/Plotly-dashboard-3F4F75?style=flat&logo=plotly)
+
 Portfólio independente de aprendizagem, desenvolvido com assistência de IA e inspirado no certificado Google Advanced Data Analytics (Foundations of Data Science). Investiga uma amostra de viagens de táxi amarelo de Nova Iorque de 2017 e prepara os dados para futura previsão de tarifas. Não é uma solução oficial do curso nem um modelo em produção.
 
 ## Fase 01 — Inspecção e preparação de dados
@@ -59,12 +61,28 @@ python src/eda.py data/2017_Yellow_Taxi_Trip_Data.csv
 jupyter notebook notebooks/02_exploratory_data_analysis.ipynb
 ```
 
+## Fase 03 — Inferência estatística
+
+O CSV é idêntico ao da Fase 02 (22.699 viagens, não as 408.294 indicadas na descrição do curso). O teste t bilateral de Welch comparou as tarifas por cartão (15.265 viagens; média 13,43 USD) e dinheiro (7.267; 12,21 USD). Diferença: 1,22 USD, IC 95% 0,87–1,56 USD, p=6,80e-12; g de Hedges=0,092. A triagem e o filtro por tarifa padrão preservam a associação positiva. A análise é observacional, não um teste A/B aleatorizado nem evidência causal.
+
+- [Notebook](notebooks/03_statistical_inference.ipynb) · [Python](src/inference.py) · [Resultados](results/phase_03/summary.json)
+- [Análise PT](reports/phase_03/analysis.pt.md) · [EN](reports/phase_03/analysis.en.md) · [Resumos executivos](reports/phase_03/)
+- [Intervalos de confiança](visualizations/phase_03/welch_confidence_intervals.svg) · [Distribuição](visualizations/phase_03/fare_distribution.svg)
+- [Dashboard Streamlit e Plotly](dashboard/README.md) · [HTML interactivo](docs/index.html) (pronto para alojamento estático, ainda não publicado como site). Tableau é apenas opcional.
+
+```bash
+python src/inference.py data/2017_Yellow_Taxi_Trip_Data.csv
+pip install -r dashboard/requirements.txt
+streamlit run dashboard/app.py
+```
+
 ## Roteiro
 
 - [x] Inspecção, auditoria, estatística preliminar e engenharia de variáveis.
 - [x] Análise exploratória e visualizações Python; CSV preparado para Tableau.
-- [ ] Publicar workbook Tableau Public.
-- [ ] Inferência estatística e testes de hipóteses.
+- [x] Visualizações em Python; guia Tableau mantido como opcional.
+- [x] Inferência estatística e testes de hipóteses.
+- [x] Código do dashboard agregado (Streamlit e HTML Plotly); alojamento pendente.
 - [ ] Regressão e previsão tarifária.
 - [ ] Machine learning e avaliação.
 - [ ] Extensão opcional: dashboard geoespacial de mobilidade.

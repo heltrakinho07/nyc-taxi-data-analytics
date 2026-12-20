@@ -2,6 +2,8 @@
 
 **English** | [Português](README.pt.md)
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat) ![SciPy](https://img.shields.io/badge/SciPy-0054A6?style=flat&logo=scipy) ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=flat&logo=jupyter) ![Streamlit](https://img.shields.io/badge/Streamlit-ready-FF4B4B?style=flat&logo=streamlit) ![Plotly](https://img.shields.io/badge/Plotly-dashboard-3F4F75?style=flat&logo=plotly)
+
 Independent, AI-assisted learning portfolio inspired by the Google Advanced Data Analytics Professional Certificate (Foundations of Data Science). This project investigates the 2017 NYC Yellow Taxi trip sample and prepares the data for future fare prediction. It is not an official course solution or a deployed prediction system.
 
 ## Phase 01 — Data inspection and preparation
@@ -61,12 +63,28 @@ python src/eda.py data/2017_Yellow_Taxi_Trip_Data.csv
 jupyter notebook notebooks/02_exploratory_data_analysis.ipynb
 ```
 
+## Phase 03 — Statistical inference
+
+The supplied CSV matches Phase 02 (22,699 trips, not the 408,294 in the course description). Welch's two-sided t-test compared metered fares for credit card (15,265 trips; $13.43 mean) and cash (7,267 trips; $12.21 mean). Difference: $1.22, 95% CI $0.87–$1.56, p=6.80e-12; Hedges g=0.092. Screening and standard-rate sensitivity preserve the positive association. This is observational, not a randomized A/B test or causal evidence.
+
+- [Notebook](notebooks/03_statistical_inference.ipynb) · [Python](src/inference.py) · [Results](results/phase_03/summary.json)
+- [Analysis EN](reports/phase_03/analysis.en.md) · [PT](reports/phase_03/analysis.pt.md) · [Executive summaries](reports/phase_03/)
+- [Confidence intervals](visualizations/phase_03/welch_confidence_intervals.svg) · [Fare distribution](visualizations/phase_03/fare_distribution.svg)
+- [Streamlit and Plotly dashboard](dashboard/README.md) · [Standalone HTML](docs/index.html) (static-hosting ready, not deployed). Tableau is optional only.
+
+```bash
+python src/inference.py data/2017_Yellow_Taxi_Trip_Data.csv
+pip install -r dashboard/requirements.txt
+streamlit run dashboard/app.py
+```
+
 ## Roadmap
 
 - [x] Phase 01: Data inspection, quality audit, feature engineering and preliminary descriptive analysis.
 - [x] Phase 02: Exploratory data analysis and Python visualizations; Tableau-ready CSV.
-- [ ] Publish the Tableau Public workbook.
-- [ ] Phase 03: Statistical inference and hypothesis testing.
+- [x] Python-first visualization approach; Tableau guide retained as optional.
+- [x] Phase 03: Statistical inference and hypothesis testing.
+- [x] Aggregate dashboard source (Streamlit and Plotly HTML); live hosting pending.
 - [ ] Phase 04: Regression and baseline fare estimation.
 - [ ] Phase 05: Machine learning evaluation.
 - [ ] Optional: GIS-based taxi-zone mobility dashboard.

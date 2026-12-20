@@ -1,0 +1,92 @@
+{
+  "source_sha256": "252200044ec1677a763eb3386333a3a1737daa608110639cb13b197fa1324b6d",
+  "raw_rows": 22699,
+  "screened_rows": 22475,
+  "excluded_other_payment_raw": 167,
+  "alpha": 0.05,
+  "hypothesis": "H0: mean fares equal; H1: mean fares differ",
+  "design": "observational; Welch independent two-sample t-test, two-sided; trip-level independence assumed",
+  "scenarios": {
+    "raw": {
+      "card": {
+        "n": 15265,
+        "mean": 13.42974778905994,
+        "median": 9.5,
+        "sd": 13.848963537365858,
+        "q1": 7.0,
+        "q3": 15.0
+      },
+      "cash": {
+        "n": 7267,
+        "mean": 12.21354616760699,
+        "median": 9.0,
+        "sd": 11.689940154427712,
+        "q1": 6.0,
+        "q3": 14.0
+      },
+      "difference_usd": 1.2162016214529494,
+      "standard_error": 0.17711327982539493,
+      "t_statistic": 6.866800855655361,
+      "degrees_freedom": 16675.485474036323,
+      "p_value_two_sided": 6.797387473031004e-12,
+      "ci95_low": 0.8690407737013606,
+      "ci95_high": 1.5633624692045383,
+      "hedges_g": 0.09219395710765635,
+      "reject_null_alpha_005": true
+    },
+    "screened": {
+      "card": {
+        "n": 15163,
+        "mean": 13.24921915188287,
+        "median": 9.5,
+        "sd": 10.854938989174313,
+        "q1": 7.0,
+        "q3": 15.0
+      },
+      "cash": {
+        "n": 7195,
+        "mean": 12.18082001389854,
+        "median": 9.0,
+        "sd": 10.43799458940089,
+        "q1": 6.0,
+        "q3": 14.0
+      },
+      "difference_usd": 1.068399137984331,
+      "standard_error": 0.15137229119966938,
+      "t_statistic": 7.058089228332064,
+      "degrees_freedom": 14642.49000213028,
+      "p_value_two_sided": 1.7639381453771057e-12,
+      "ci95_low": 0.7716903727296637,
+      "ci95_high": 1.3651079032389983,
+      "hedges_g": 0.0996371601905576,
+      "reject_null_alpha_005": true
+    },
+    "screened_standard_rate": {
+      "card": {
+        "n": 14768,
+        "mean": 12.142707204767063,
+        "median": 9.5,
+        "sd": 8.396246321823794,
+        "q1": 6.5,
+        "q3": 14.5
+      },
+      "cash": {
+        "n": 7037,
+        "mean": 11.230922268011938,
+        "median": 8.5,
+        "sd": 8.117792656000164,
+        "q1": 6.0,
+        "q3": 13.5
+      },
+      "difference_usd": 0.9117849367551258,
+      "standard_error": 0.11890420558194159,
+      "t_statistic": 7.6682311806606265,
+      "degrees_freedom": 14270.699399771695,
+      "p_value_two_sided": 1.8562140375759432e-14,
+      "ci95_low": 0.6787172086695312,
+      "ci95_high": 1.1448526648407205,
+      "hedges_g": 0.10975188191344469,
+      "reject_null_alpha_005": true
+    }
+  }
+}
