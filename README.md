@@ -78,6 +78,18 @@ pip install -r dashboard/requirements.txt
 streamlit run dashboard/app.py
 ```
 
+## Phase 04 — Multiple linear regression
+
+Executed on the 22,699-trip sample. The exploratory full-sample benchmark achieves R² 0.8683 (MAE $2.13), but it uses test observations when calculating route averages. Training-only route statistics and out-of-fold training features give a more rigorous R² 0.6602 and MAE $3.45 on capped fares, or R² 0.6256 and MAE $3.51 on original fares. This is an exploratory analysis, not a production fare estimator.
+
+- [Regression notebook](notebooks/04_fare_regression.ipynb) · [Python](src/regression.py) · [Aggregate results](results/phase_04/summary.json)
+- [Executive summary EN](reports/phase_04/executive_summary.en.md) · [PT](reports/phase_04/executive_summary.pt.md)
+
+```bash
+python src/regression.py
+jupyter notebook notebooks/04_fare_regression.ipynb
+```
+
 ## Roadmap
 
 - [x] Phase 01: Data inspection, quality audit, feature engineering and preliminary descriptive analysis.
@@ -85,7 +97,7 @@ streamlit run dashboard/app.py
 - [x] Python-first visualization approach; Tableau guide retained as optional.
 - [x] Phase 03: Statistical inference and hypothesis testing.
 - [x] Aggregate dashboard source (Streamlit and Plotly HTML); live hosting pending.
-- [ ] Phase 04: Regression and baseline fare estimation.
+- [x] Phase 04: Regression and baseline fare estimation; leakage-aware validation.
 - [ ] Phase 05: Machine learning evaluation.
 - [ ] Optional: GIS-based taxi-zone mobility dashboard.
 
