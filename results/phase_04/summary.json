@@ -1,0 +1,32 @@
+{
+  "sample_rows": 22699,
+  "features": [
+    "mean_distance",
+    "mean_duration",
+    "passenger_count",
+    "rush_hour",
+    "VendorID"
+  ],
+  "exploratory_full_sample": {
+    "r2": 0.8682583641795454,
+    "mae": 2.133654984059387,
+    "rmse": 3.785030271609323,
+    "mse": 14.326454156998945
+  },
+  "leakage_aware_capped_target": {
+    "r2": 0.660220581601707,
+    "mae": 3.4482737709372167,
+    "rmse": 6.078639189313786,
+    "mse": 36.94985439386136
+  },
+  "leakage_aware_original_target": {
+    "r2": 0.6256282469974698,
+    "mae": 3.512304607941622,
+    "rmse": 6.638415573233296,
+    "mse": 44.068561322946344
+  },
+  "unseen_test_route_share": 0.08590308370044053,
+  "test_size": 0.2,
+  "seed": 0,
+  "disclosure": "Independent AI-assisted portfolio; no official course materials or dataset redistributed."
+}
