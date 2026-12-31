@@ -76,6 +76,18 @@ pip install -r dashboard/requirements.txt
 streamlit run dashboard/app.py
 ```
 
+## Fase 04 — Regressão linear múltipla
+
+Executada na amostra de 22.699 viagens. A referência exploratória apresenta R² 0,8683 (MAE 2,13 USD), mas usa observações de teste para estimar as médias das rotas. O modelo com histórico de treino e características de treino fora da dobra apresenta R² 0,6602 e MAE 3,45 USD na tarifa limitada, ou R² 0,6256 e MAE 3,51 USD na tarifa original. A análise é exploratória, não é um estimador tarifário em produção.
+
+- [Notebook de regressão](notebooks/04_fare_regression.ipynb) · [Python](src/regression.py) · [Resultados agregados](results/phase_04/summary.json)
+- [Resumo executivo PT](reports/phase_04/executive_summary.pt.md) · [EN](reports/phase_04/executive_summary.en.md)
+
+```bash
+python src/regression.py
+jupyter notebook notebooks/04_fare_regression.ipynb
+```
+
 ## Roteiro
 
 - [x] Inspecção, auditoria, estatística preliminar e engenharia de variáveis.
@@ -83,7 +95,7 @@ streamlit run dashboard/app.py
 - [x] Visualizações em Python; guia Tableau mantido como opcional.
 - [x] Inferência estatística e testes de hipóteses.
 - [x] Código do dashboard agregado (Streamlit e HTML Plotly); alojamento pendente.
-- [ ] Regressão e previsão tarifária.
+- [x] Regressão e previsão tarifária; avaliação sem fuga de informação.
 - [ ] Machine learning e avaliação.
 - [ ] Extensão opcional: dashboard geoespacial de mobilidade.
 
